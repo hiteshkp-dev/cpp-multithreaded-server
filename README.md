@@ -44,7 +44,7 @@ Build Tool: Make
 
 Clone the repository
 
-git clone [https://github.com/YOUR_USERNAME/cpp-multithreaded-server.git](https://github.com/YOUR_USERNAME/cpp-multithreaded-server.git)
+git clone [https://github.com/hiteshkp-dev/cpp-multithreaded-server.git](https://github.com/hiteshkp-dev/cpp-multithreaded-server.git)
 cd cpp-multithreaded-server
 
 
